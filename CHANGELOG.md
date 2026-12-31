@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/JorisJonkers-dev/template-go/compare/v0.1.1...v0.1.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* **ci:** cancel superseded runs and skip label events ([#38](https://github.com/JorisJonkers-dev/template-go/issues/38)) ([51e599c](https://github.com/JorisJonkers-dev/template-go/commit/51e599c314deb82f0993cb7718d0172e07b2bc00))
+
 ## [0.1.1](https://github.com/JorisJonkers-dev/template-go/compare/v0.1.0...v0.1.1) (2026-11-12)
 
 
